@@ -19,11 +19,7 @@ docker volume prune -a
 
 Выполненная команда:
 ```bash
-# Для Linux:
 netstat -tuln | grep :8088
-
-# Для Windows:
-netstat -aon | findstr :8088
 ```
 
 ![Проверка порта 8088](2.png)
