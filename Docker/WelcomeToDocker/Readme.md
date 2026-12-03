@@ -5,7 +5,7 @@
 
 Выполненные команды:
 ```bash
-docker stop \$(docker ps -q)
+docker stop $(docker ps -q)
 docker container prune
 docker volume prune -a
 ```
