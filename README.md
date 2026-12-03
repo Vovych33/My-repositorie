@@ -5,7 +5,7 @@
 * [Markdown](Markdown.md)
 * [Mermaid](Mermaid.md)
 * [Bash CLI](Bash/BashCLI.md)
-* [Bash Scripting](Bash/Readme.md)
+* [Bash Scripting](Bash/README.md)
 * [Git](Git.md)
 * [Docker](Docker.md)
 
@@ -15,8 +15,8 @@
 
 | Работа | Ссылка |
 | :--- | :--- |
-| **Bash Scripting** | [Открыть](Bash/BashWork/Readme.md) |
-| **Docker** | [Открыть](Docker/Readme.md) |
+| **Bash Scripting** | [Открыть](Bash/BashWork/README.md) |
+| **Docker** | [Открыть](Docker/README.md) |
 
 ---
 
