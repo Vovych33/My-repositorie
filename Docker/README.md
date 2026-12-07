@@ -9,3 +9,6 @@
 1. [PostgreSQL](PostgreSQL/README.md)
 1. [Redis](Redis/README.md)
 1. [Ubuntu](Ubuntu/README.md)
+1. [Python](Python/README.md)
+1. [Node.js](Node.js/README.md)
+1. [MySQL](MySQL/README.md)
