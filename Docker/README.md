@@ -20,3 +20,4 @@
 1. [ApacheServer](ApacheServer/README.md)
 1. [Jira](Jira/README.md)
 1. [Ollama](Ollama/README.md)
+1. [LibreDB](LibreDB/README.md)
