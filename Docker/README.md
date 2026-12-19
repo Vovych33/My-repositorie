@@ -21,3 +21,4 @@
 1. [Jira](Jira/README.md)
 1. [Ollama](Ollama/README.md)
 1. [LibreDB](LibreDB/README.md)
+1. [Doom](Doom/README.md)
